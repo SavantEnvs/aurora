@@ -1,0 +1,11 @@
+project: savantenvs/aurora
+target: fuzz-texture-dds-png
+
+cmds:
+  - cmd: /mayhem/fuzz_texture_dds_png
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-texture-dds-png/testsuite

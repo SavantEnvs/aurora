@@ -1,0 +1,11 @@
+project: savantenvs/aurora
+target: fuzz-os-utf
+
+cmds:
+  - cmd: /mayhem/fuzz_os_utf
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-os-utf/testsuite

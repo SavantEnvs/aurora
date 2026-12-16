@@ -1,0 +1,4 @@
+{"$version":1,"ports":[{"state":"auto"},{"state":"none"},{"state":"controller","guid":"030000007e0500003703000000000000","serial":"ab-12","vid":"057E","pid":"0337","name":"GC Adapter","port":1},{"state":"auto"}],
+"keyboard":[{"bindings":{"a":{"type":"key","key":"x"},"b":[{"type":"key","key":"f3","held":[{"type":"key","key":"lshift","threshold":0.25}]},{"type":"mouse_button","button":"left"}],"start":null,"stick_x":{"type":"key","key":"left","scale":-1.0}},"settings":{"useDeadzones":false,"wpadExtension":"classic"}}],
+"controllers":[{"identity":{"guid":"03000000de2800000512000000000000","serial":"","vid":"28DE","pid":"1205","name":"Pad"},"bindings":{"a":{"type":"gamepad_button","button":"south"},"trigger_l":{"type":"gamepad_axis","axis":"lefttrigger","direction":"positive","deadZone":0.1}},"settings":{"rumbleIntensityLow":0.75,"wpadExtension":"core"}}],
+"device":{"rumbleIntensityLow":0.1,"rumbleIntensityHigh":1.0}}

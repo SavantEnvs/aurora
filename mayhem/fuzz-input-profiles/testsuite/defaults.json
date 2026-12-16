@@ -1,0 +1,84 @@
+{
+  "$version": 1,
+  "controllers": [],
+  "device": {
+    "rumbleIntensityHigh": 0.5000076293945313,
+    "rumbleIntensityLow": 0.5000076293945313
+  },
+  "keyboard": [
+    {
+      "bindings": {},
+      "settings": {
+        "emulateTriggers": true,
+        "forceDeviceRumble": false,
+        "leftStickDeadZone": 0.24414807558059692,
+        "leftTriggerThreshold": 0.9506821036338806,
+        "rightStickDeadZone": 0.24414807558059692,
+        "rightTriggerThreshold": 0.9506821036338806,
+        "rumbleIntensityHigh": 0.5,
+        "rumbleIntensityLow": 0.5,
+        "useDeadzones": true,
+        "wpadExtension": "freestyle"
+      }
+    },
+    {
+      "bindings": {},
+      "settings": {
+        "emulateTriggers": true,
+        "forceDeviceRumble": false,
+        "leftStickDeadZone": 0.24414807558059692,
+        "leftTriggerThreshold": 0.9506821036338806,
+        "rightStickDeadZone": 0.24414807558059692,
+        "rightTriggerThreshold": 0.9506821036338806,
+        "rumbleIntensityHigh": 0.5,
+        "rumbleIntensityLow": 0.5,
+        "useDeadzones": true,
+        "wpadExtension": "freestyle"
+      }
+    },
+    {
+      "bindings": {},
+      "settings": {
+        "emulateTriggers": true,
+        "forceDeviceRumble": false,
+        "leftStickDeadZone": 0.24414807558059692,
+        "leftTriggerThreshold": 0.9506821036338806,
+        "rightStickDeadZone": 0.24414807558059692,
+        "rightTriggerThreshold": 0.9506821036338806,
+        "rumbleIntensityHigh": 0.5,
+        "rumbleIntensityLow": 0.5,
+        "useDeadzones": true,
+        "wpadExtension": "freestyle"
+      }
+    },
+    {
+      "bindings": {},
+      "settings": {
+        "emulateTriggers": true,
+        "forceDeviceRumble": false,
+        "leftStickDeadZone": 0.24414807558059692,
+        "leftTriggerThreshold": 0.9506821036338806,
+        "rightStickDeadZone": 0.24414807558059692,
+        "rightTriggerThreshold": 0.9506821036338806,
+        "rumbleIntensityHigh": 0.5,
+        "rumbleIntensityLow": 0.5,
+        "useDeadzones": true,
+        "wpadExtension": "freestyle"
+      }
+    }
+  ],
+  "ports": [
+    {
+      "state": "auto"
+    },
+    {
+      "state": "none"
+    },
+    {
+      "state": "none"
+    },
+    {
+      "state": "none"
+    }
+  ]
+}

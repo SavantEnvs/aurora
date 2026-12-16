@@ -1,0 +1,11 @@
+project: savantenvs/aurora
+target: fuzz-gx-dl
+
+cmds:
+  - cmd: /mayhem/fuzz_gx_dl
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-gx-dl/testsuite

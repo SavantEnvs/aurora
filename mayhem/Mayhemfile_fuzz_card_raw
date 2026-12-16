@@ -1,0 +1,11 @@
+project: savantenvs/aurora
+target: fuzz-card-raw
+
+cmds:
+  - cmd: /mayhem/fuzz_card_raw
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-card-raw/testsuite
